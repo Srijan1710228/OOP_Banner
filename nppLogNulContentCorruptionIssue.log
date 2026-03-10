@@ -1,0 +1,27 @@
+2026-02-09 09:48:56  WM_QUERYENDSESSION (lParam: 0 - ordinary system shutdown/restart) =====================================
+2026-02-09 09:48:56  WM_ENDSESSION (wParam: TRUE, lParam: 0 - ordinary system shutdown/restart)
+2026-02-09 09:48:56  E:\Notepad++\config.xml is opened.
+2026-02-09 09:48:56  E:\Notepad++\config.xml  8587/8587 bytes are written.
+2026-02-09 09:48:56  E:\Notepad++\config.xml is closed.
+2026-02-09 09:48:56  E:\Notepad++\session.xml is opened.
+2026-02-09 09:48:56  E:\Notepad++\session.xml  1393/1393 bytes are written.
+2026-02-09 09:48:57  E:\Notepad++\session.xml is closed.
+2026-02-09 09:48:57  WM_DESTROY (isEndSessionStarted == true)
+2026-02-10 09:41:45  WM_QUERYENDSESSION (lParam: 0 - ordinary system shutdown/restart) =====================================
+2026-02-10 09:41:45  WM_ENDSESSION (wParam: TRUE, lParam: 0 - ordinary system shutdown/restart)
+2026-02-10 09:41:45  E:\Notepad++\config.xml is opened.
+2026-02-10 09:41:45  E:\Notepad++\config.xml  8649/8649 bytes are written.
+2026-02-10 09:41:46  E:\Notepad++\config.xml is closed.
+2026-02-10 09:41:46  E:\Notepad++\session.xml is opened.
+2026-02-10 09:41:46  E:\Notepad++\session.xml  2585/2585 bytes are written.
+2026-02-10 09:41:46  E:\Notepad++\session.xml is closed.
+2026-02-10 09:41:46  WM_DESTROY (isEndSessionStarted == true)
+2026-02-19 10:41:30  WM_QUERYENDSESSION (lParam: 0 - ordinary system shutdown/restart) =====================================
+2026-02-19 10:41:30  WM_ENDSESSION (wParam: TRUE, lParam: 0 - ordinary system shutdown/restart)
+2026-02-19 10:41:31  E:\Notepad++\config.xml is opened.
+2026-02-19 10:41:31  E:\Notepad++\config.xml  8651/8651 bytes are written.
+2026-02-19 10:41:31  E:\Notepad++\config.xml is closed.
+2026-02-19 10:41:31  E:\Notepad++\session.xml is opened.
+2026-02-19 10:41:31  E:\Notepad++\session.xml  3168/3168 bytes are written.
+2026-02-19 10:41:32  E:\Notepad++\session.xml is closed.
+2026-02-19 10:41:32  WM_DESTROY (isEndSessionStarted == true)
